@@ -5,3 +5,7 @@ Aquí podrás encontrar todas las secciones para poder usar adecuadamente este s
 ## Índice de navegación
 
 [Explicación del proyecto](/Proyecto.md)
+
+[❖  Foundations](/Foundations.md)
+
+[❖  Components](/Components.md)
