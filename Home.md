@@ -4,8 +4,8 @@ Aquí podrás encontrar todas las secciones para poder usar adecuadamente este s
 
 ## Índice de navegación
 
-[Explicación del proyecto](/Proyecto.md)
+[Explicación del proyecto](Proyecto)
 
-[❖  Foundations](/Components)
+[❖ Foundations](❖ Foundations)
 
-[❖  Components](/Foundations.md)
+[❖ Components](❖ Components)
