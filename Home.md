@@ -6,6 +6,6 @@ Aquí podrás encontrar todas las secciones para poder usar adecuadamente este s
 
 [Explicación del proyecto](/Proyecto.md)
 
-[❖  Foundations](/❖ Components)
+[❖  Foundations](/Components)
 
-[❖  Components](/❖ Foundations.md)
+[❖  Components](/Foundations.md)
