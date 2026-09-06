@@ -4,4 +4,4 @@ Aquí podrás encontrar todas las secciones para poder usar adecuadamente este s
 
 ## Índice de navegación
 
-[Explicación del proyecto](/proyecto.md)
+[Explicación del proyecto](/Proyecto.md)
